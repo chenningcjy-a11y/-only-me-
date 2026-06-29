@@ -1,0 +1,8 @@
+{
+  "name": "多维度潜意识人格测定系统",
+  "description": "A prank personality test with an overly academic interface and a fixed joke outcome.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
